@@ -20,7 +20,7 @@ to solve real-world problems.
 ---
 
 # 🚀 About Me
-I'm a Software Engineering student passionate about building reliable software and solving real-world problems. Currently focused on Cloud Engineering and Mobile Development. I enjoy designing applications, improving my software engineering skills, and learning how to build scalable and maintainable systems. My goal is to become a Cloud & backend engineer who creates impactful technology solutions.
+I'm an Information technology Student passionate about building reliable software and solving real-world problems. Currently focused on Cloud Engineering and Mobile Development. I enjoy designing applications, improving my software engineering skills, and learning how to build scalable and maintainable systems. My goal is to become a Cloud & backend engineer who creates impactful technology solutions.
 
 ----
 
