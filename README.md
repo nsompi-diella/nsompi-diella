@@ -36,7 +36,7 @@ I'm an Information technology Student passionate about building reliable softwar
 
 **Backend**
 
-<img src="https://skillicons.dev/icons?i=python" />
+<img src="https://skillicons.dev/icons?i=python,php" />
 
 **Tools**
 
