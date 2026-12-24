@@ -10,7 +10,7 @@
 
 <p>
 <p>
-BBuilding software, backend services, and cloud infrastructure, with a focus on deployment and maintenance, to solve real-world problems.
+Building software,Backend services, and Cloud infrastructure, with a focus on deployment and maintenance, to solve real-world problems.
 </p>
 </p>
 
@@ -19,15 +19,17 @@ BBuilding software, backend services, and cloud infrastructure, with a focus on 
 ---
 
 # 🚀 About Me
-I'm an Information technology Student passionate about building reliable software and solving real-world problems. Currently focused on Cloud Engineering and Mobile Development. I enjoy designing applications, improving my software engineering skills, and learning how to build scalable and maintainable systems. My goal is to become a Cloud & backend engineer who creates impactful technology solutions.
+I'm an Information Technology student passionate about building reliable software and solving real-world problems.
 
+Currently focused on **Mobile Development, Backend Engineering, and Cloud & DevOps**. I enjoy designing and developing applications, improving my software engineering skills, and learning how to deploy, manage, and maintain scalable and reliable systems.
+
+My goal is to become a **Mobile & Cloud DevOps Engineer**, capable of building impactful software solutions and managing the infrastructure that powers them.
 ----
 
 ## 🛠️ Skills
-**System Administration & Cloud devops Engineering**
+** Cloud & devops Engineering**
 
-<img src="https://skillicons.dev/icons?i=linux" />
-
+<!-- <img src="https://skillicons.dev/icons?i=linux" /> -->
 
 **Mobile**
 
@@ -35,7 +37,7 @@ I'm an Information technology Student passionate about building reliable softwar
 
 **Backend**
 
-<img src="https://skillicons.dev/icons?i=python,php" />
+<!-- <img src="https://skillicons.dev/icons?i=python,php" /> -->
 
 **Tools**
 
