@@ -10,8 +10,7 @@
 
 <p>
 <p>
-Building software, backend services, and cloud infrastructure
-to solve real-world problems.
+BBuilding software, backend services, and cloud infrastructure, with a focus on deployment and maintenance, to solve real-world problems.
 </p>
 </p>
 
