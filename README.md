@@ -27,7 +27,7 @@ My goal is to become a **Mobile & Cloud DevOps Engineer**, capable of building i
 ----
 
 ## 🛠️ Skills
-** Cloud & devops Engineering**
+**Cloud & devops Engineering**
 
 <!-- <img src="https://skillicons.dev/icons?i=linux" /> -->
 
@@ -47,21 +47,20 @@ My goal is to become a **Mobile & Cloud DevOps Engineer**, capable of building i
 
 ## ⭐ Projects
 
-<table> 
+<!-- <table> 
   <tr>
     <td width="50%"> 
     <h4>📌 Login UI </h4> 
       <p>Simple login & singup authentication.</p> <a href="https://github.com/nsompi-diella/flutter_login_ui-.git">🔗Repo </a> <br> <a href="">🔗demo </a> 
     </td> 
   </tr> 
-</table>
+</table> -->
 
 ---
 
 ## 🎯 Goal
 
-Become a **Cloud & DevOps Engineer** while building strong skills in **Backend Development and Flutter**.
-
+Become a **Cloud Engineer specializing in Cloud Architecture and Cloud Security**, while developing strong skills in **Mobile Development (Flutter) and Backend Engineering**.
 ---
 
 # 📊 GitHub Stats: 
