@@ -5,9 +5,7 @@
 <h3>Information technology Student</h3>
 
 <p>
-• ☁️ Cloud & DevOps  •  📱 Flutter Developer  • 🖥️ Backend 
-</p>
-
+• ☁️ Cloud Engineering (Architecture & Security) • 📱 Flutter Developer • 🖥️ Backend Developer</p>
 <p>
 <p>
 Building software,Backend services, and Cloud infrastructure, with a focus on deployment and maintenance, to solve real-world problems.
